@@ -1,5 +1,9 @@
 # 发布说明
 
+## 0. 前置条件
+
+先部署并验证 `https://stock.wson-ai-learn.com/api/v1/agent/*`，再发布 npm 与提交市场。客户端单独发布会在运行时返回 404。
+
 ## 1. npm
 
 ```bash
