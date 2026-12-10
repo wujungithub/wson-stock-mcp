@@ -2,7 +2,7 @@
 
 ## 0. 前置条件
 
-先部署并验证 `https://stock.wson-ai-learn.com/api/v1/agent/*`，再发布 npm 与提交市场。客户端单独发布会在运行时返回 404。
+`https://stock.wson-ai-learn.com/api/v1/agent/*` 已于 2026-12-10 上线并完成 5 个工具联调。现在可以发布 npm 与提交市场。
 
 ## 1. npm
 
