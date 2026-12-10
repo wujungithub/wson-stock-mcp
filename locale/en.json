@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Wson A-share review data",
+    "description": "Connect the Wson A-share post-market data MCP: market snapshot, model watch-record performance, trading calendar, quotes, and content brief.",
+    "detail": "docs/DETAIL.md"
+  }
+}

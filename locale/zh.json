@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Wson A股复盘数据",
+    "description": "连接 Wson A股盘后数据 MCP：市场快照、模型关注记录表现、交易日历、指定代码行情、复盘内容事实包。",
+    "detail": "docs/DETAIL.md"
+  }
+}
