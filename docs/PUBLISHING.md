@@ -1,8 +1,10 @@
 # 发布说明
 
-## 0. 前置条件
+## 0. 发布状态
 
-`https://stock.wson-ai-learn.com/api/v1/agent/*` 已于 2026-12-10 上线并完成 5 个工具联调。现在可以发布 npm 与提交市场。
+- 生产接口 `https://stock.wson-ai-learn.com/api/v1/agent/*`：2026-12-10 上线，5 个工具联调通过。
+- npm：`wson-stock-mcp@0.1.0`、`wson-dsh-stock-mcp@0.1.0` 已于 2026-12-10 发布。
+- DSH 插件：已从 npm 包安装并启用，5 个 `mcp__wson_stock__*` 工具调用成功。
 
 ## 1. npm
 

@@ -6,7 +6,9 @@ A股盘后数据 MCP Server + DSH 插件。只读数据工具，适合 DSH、Wor
 
 ## 发布状态
 
-生产接口 `/api/v1/agent/*` 已于 2026-12-10 上线并通过 5 个工具的联调。npm 包 `wson-stock-mcp`、`wson-dsh-stock-mcp` 尚未发布；发布后即可安装。
+- 生产接口 `/api/v1/agent/*`：2026-12-10 上线，5 个工具联调通过
+- npm：[`wson-stock-mcp@0.1.0`](https://www.npmjs.com/package/wson-stock-mcp) / [`wson-dsh-stock-mcp@0.1.0`](https://www.npmjs.com/package/wson-dsh-stock-mcp) 已发布
+- DSH 插件：已从 npm 包安装并启用，`mcp__wson_stock__market_snapshot` 等 5 个工具调用成功
 
 ## 工具
 
@@ -21,8 +23,6 @@ A股盘后数据 MCP Server + DSH 插件。只读数据工具，适合 DSH、Wor
 ## 安装
 
 ### DSH
-
-发布到 npm 后：
 
 ```bash
 dsh plugin --profile <profile> add "npm:wson-dsh-stock-mcp@0.1.0"
