@@ -1,0 +1,27 @@
+{
+  "name": "wson-stock-mcp",
+  "version": "0.1.0",
+  "description": "Wson A-share review MCP server: market snapshot, model watch-record performance, trading calendar, quotes, and content brief.",
+  "type": "module",
+  "bin": { "wson-stock-mcp": "./server.js" },
+  "main": "./server.js",
+  "files": ["server.js", "http.js", "core.js", "README.md", "LICENSE"],
+  "scripts": {
+    "start": "node server.js",
+    "start:http": "node http.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "express": "^5.2.1",
+    "zod": "^4.6.7"
+  },
+  "engines": { "node": ">=18" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wujungithub/wson-stock-mcp.git",
+    "directory": "mcp-server"
+  },
+  "homepage": "https://stock.wson-ai-learn.com",
+  "keywords": ["mcp", "a-share", "stock", "dsh", "harness", "financial-data"],
+  "license": "MIT"
+}
