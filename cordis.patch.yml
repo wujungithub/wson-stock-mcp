@@ -1,0 +1,16 @@
+# Wson A股复盘 MCP for DSH.
+# Requires the npm package wson-stock-mcp to be published.
+- insert:
+    - id: wson-stock-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: wson_stock
+        transport: stdio
+        command: npx
+        args:
+          - -y
+          - wson-stock-mcp@0.1.0
+        env:
+          WSON_API_BASE: https://stock.wson-ai-learn.com/api/v1/agent
+        failOnStartupError: false
+        toolCallTimeoutMs: 30000
