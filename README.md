@@ -38,6 +38,53 @@ dsh plugin --profile <profile> add "npm:wson-dsh-stock-mcp@0.1.0"
 claude mcp add --transport stdio wson_stock -- npx -y wson-stock-mcp@0.1.0
 ```
 
+### WorkBuddy
+
+WorkBuddy 使用标准 MCP 配置，有两种装法。
+
+**方式 A：自动写入（推荐）**
+
+在本仓库根目录执行：
+
+```bash
+node scripts/install-workbuddy.mjs
+```
+
+脚本会合并写入 `~/.workbuddy/mcp.json`，备份原文件，可重复执行。
+卸载用 `--uninstall`，只预览不写入用 `--dry-run`。
+
+**方式 B：界面添加**
+
+WorkBuddy →「MCP 服务管理」→ 右上「+ 添加 MCP」：
+
+```
+名称：wson-stock
+命令：npx
+参数：-y wson-stock-mcp@0.1.0
+```
+
+保存后重启 WorkBuddy，在 MCP 列表看到 `wson-stock` 为绿色、5 个工具已启用即成功。
+
+**方式 C：手动改配置文件**
+
+把 `wson-stock` 这一条合并进 `~/.workbuddy/mcp.json` 现有的 `mcpServers`：
+
+```json
+{
+  "mcpServers": {
+    "wson-stock": {
+      "command": "npx",
+      "args": ["-y", "wson-stock-mcp@0.1.0"],
+      "env": { "WSON_API_BASE": "https://stock.wson-ai-learn.com/api/v1/agent" }
+    }
+  }
+}
+```
+
+装好后对 WorkBuddy 说「用 wson-stock 查一下今天的大盘情况」即可验证。
+
+> WorkBuddy 官方连接器市场上架需要企业认证，本插件不在该市场内，所以走上面三种手动接入方式，全程无需注册与认证。
+
 ### Cursor / Codex
 
 见 `examples/`。所有客户端都通过 stdio 启动 `wson-stock-mcp`，默认请求生产 API：

@@ -3,11 +3,37 @@
   "version": "0.1.0",
   "description": "DSH plugin for Wson A-share review data: market snapshot, model watch-record performance, trading calendar, quotes, and content brief.",
   "type": "module",
-  "exports": { "./locale/*.json": "./locale/*.json", "./icon": "./icon.svg" },
-  "files": ["cordis.patch.yml", "locale/*.json", "docs", "icon.svg", "README.md"],
-  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } },
-  "repository": { "type": "git", "url": "git+https://github.com/wujungithub/wson-stock-mcp.git" },
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "scripts"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wujungithub/wson-stock-mcp.git"
+  },
   "homepage": "https://stock.wson-ai-learn.com",
-  "keywords": ["dsh", "dsh-plugin", "mcp", "a-share", "harness"],
-  "license": "MIT"
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "mcp",
+    "a-share",
+    "harness"
+  ],
+  "license": "MIT",
+  "scripts": {
+    "install-workbuddy": "node scripts/install-workbuddy.mjs"
+  }
 }
