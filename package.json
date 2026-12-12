@@ -1,6 +1,6 @@
 {
   "name": "wson-dsh-stock-mcp",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "DSH plugin for Wson A-share review data: market snapshot, model watch-record performance, trading calendar, quotes, and content brief.",
   "type": "module",
   "exports": {
